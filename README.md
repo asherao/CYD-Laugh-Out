@@ -143,6 +143,9 @@ no updater, so there's nothing to avoid here.
 
 ## Changelog
 
+- **1.3** — The version number is now shown on the start screen,
+  under the title, so you can tell which build is running.
+  Verified working on the ESP32-2432S028R.
 - **1.2** — The Shuffle & Start label still overflowed at 12pt, so the
   button labels (Shuffle & Start, Shuffle Again) now use the smaller
   9pt bold font, and both buttons are the same wide size.

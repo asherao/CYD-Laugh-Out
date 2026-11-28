@@ -1,5 +1,5 @@
 // ============================================================================
-//  CYD-Laugh-Out v1.2 -- a CYD version of "You Laugh, You're Out"
+//  CYD-Laugh-Out v1.3 -- a CYD version of "You Laugh, You're Out"
 //  One player (the Joker) peeks at a silly prompt card and has the timer
 //  (30 / 45 / 60 seconds) to act it out and make everyone else laugh.
 //  Anyone who laughs is out -- tokens and scoring are handled in real
@@ -92,6 +92,8 @@ struct Settings {
 #define MAX_DECK 600
 
 enum Screen { SCR_START = 0, SCR_GAME = 1, SCR_END = 2 };
+
+#define APP_VERSION "1.3"  // shown on the start screen; bump with meta.txt
 
 TFT_eSPI tft = TFT_eSPI();
 Preferences prefs;
@@ -665,6 +667,8 @@ void drawStart() {
   String info = String(deckCount) + " cards - " +
                 (usingSD ? "SD cards" : "Built-in cards");
   drawCenteredStr(info, SCR_W / 2, 104);
+  tft.setFreeFont(&FreeSans9pt7b);
+  drawCentered("v" APP_VERSION, SCR_W / 2, 86);
   for (int i = 0; i < 3; i++) {
     int x, y, w, h;
     startChipRect(i, x, y, w, h);
