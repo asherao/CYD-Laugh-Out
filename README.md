@@ -143,6 +143,8 @@ no updater, so there's nothing to avoid here.
 
 ## Changelog
 
+- **1.1** — Start screen fix: the Shuffle & Start button is wider, so
+  its label fits inside the button.
 - **1.0** — First release: 375-card kid-safe deck, hidden-card peek
   privacy, tap to reveal, 2-second hold for the next card, 30/45/60
   second numeric timer, gentle red time's-up pulse on screen + back

@@ -1,5 +1,5 @@
 // ============================================================================
-//  CYD-Laugh-Out v1.0 -- a CYD version of "You Laugh, You're Out"
+//  CYD-Laugh-Out v1.1 -- a CYD version of "You Laugh, You're Out"
 //  One player (the Joker) peeks at a silly prompt card and has the timer
 //  (30 / 45 / 60 seconds) to act it out and make everyone else laugh.
 //  Anyone who laughs is out -- tokens and scoring are handled in real
@@ -652,7 +652,7 @@ void startChipRect(int idx, int& x, int& y, int& w, int& h) {
   y = 118;
 }
 void shuffleBtnRect(int& x, int& y, int& w, int& h) {
-  x = 55; y = 162; w = 210; h = 48;
+  x = 25; y = 162; w = 270; h = 48;  // wide enough for the 12pt label
 }
 
 void drawStart() {
