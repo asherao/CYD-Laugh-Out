@@ -1,5 +1,5 @@
 // ============================================================================
-//  CYD-Laugh-Out v1.1 -- a CYD version of "You Laugh, You're Out"
+//  CYD-Laugh-Out v1.2 -- a CYD version of "You Laugh, You're Out"
 //  One player (the Joker) peeks at a silly prompt card and has the timer
 //  (30 / 45 / 60 seconds) to act it out and make everyone else laugh.
 //  Anyone who laughs is out -- tokens and scoring are handled in real
@@ -683,8 +683,8 @@ void drawStart() {
   shuffleBtnRect(x, y, w, h);
   tft.fillRoundRect(x, y, w, h, 10, colAccent());
   tft.setTextColor(C565(6, 43, 22), colAccent());
-  tft.setFreeFont(&FreeSansBold12pt7b);
-  drawCentered("SHUFFLE & START", SCR_W / 2, y + 30);
+  tft.setFreeFont(&FreeSansBold9pt7b);
+  drawCentered("SHUFFLE & START", SCR_W / 2, y + 29);
   tft.setTextColor(colMuted(), colBg());
   tft.setTextFont(1);
   tft.setTextSize(1);
@@ -696,7 +696,7 @@ void drawStart() {
 //  END screen
 // ---------------------------------------------------------------------------
 void againBtnRect(int& x, int& y, int& w, int& h) {
-  x = 65; y = 140; w = 190; h = 48;
+  x = 25; y = 140; w = 270; h = 48;  // same width as the start button
 }
 
 void drawEnd() {
@@ -712,8 +712,8 @@ void drawEnd() {
   againBtnRect(x, y, w, h);
   tft.fillRoundRect(x, y, w, h, 10, colAccent());
   tft.setTextColor(C565(6, 43, 22), colAccent());
-  tft.setFreeFont(&FreeSansBold12pt7b);
-  drawCentered("SHUFFLE AGAIN", SCR_W / 2, y + 30);
+  tft.setFreeFont(&FreeSansBold9pt7b);
+  drawCentered("SHUFFLE AGAIN", SCR_W / 2, y + 29);
 }
 
 // ---------------------------------------------------------------------------

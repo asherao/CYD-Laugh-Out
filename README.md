@@ -143,6 +143,9 @@ no updater, so there's nothing to avoid here.
 
 ## Changelog
 
+- **1.2** — The Shuffle & Start label still overflowed at 12pt, so the
+  button labels (Shuffle & Start, Shuffle Again) now use the smaller
+  9pt bold font, and both buttons are the same wide size.
 - **1.1** — Start screen fix: the Shuffle & Start button is wider, so
   its label fits inside the button.
 - **1.0** — First release: 375-card kid-safe deck, hidden-card peek
